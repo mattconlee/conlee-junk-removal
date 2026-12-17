@@ -1,0 +1,16 @@
+{
+  "name": "conlee-junk-removal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "d3-geo": "3.1.1",
+    "topojson-client": "3.1.0",
+    "us-atlas": "3.0.1"
+  },
+  "devDependencies": {
+    "lucide-static": "0.460.0"
+  }
+}

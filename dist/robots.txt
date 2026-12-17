@@ -1,0 +1,5 @@
+# Conlee Junk Removal is a concept site and is kept out of search results.
+# Crawling is allowed on purpose: every page and response carries "noindex", and a crawler has to fetch a page to see that.
+# Blocking crawling here would hide the noindex and let bare URLs be listed.
+User-agent: *
+Allow: /
